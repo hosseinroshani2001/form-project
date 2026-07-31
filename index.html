@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Project</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+ <div id="form-contaner">
+<form action="#">
+    <div>
+        <h2 class="form-title">signup form</h2>
+    </div>
+<div>
+    <label for="fullName">fullName</label>
+    <input type="text" id="fullName" placeholder="e.g hossein roshani" class="input-box">
+</div>
+<div>
+    <label for="email">email</label>
+    <input type="email" placeholder="you@example.com" class="input-box">
+</div>
+<div>
+    <label for="password">password</label>
+    <input type="password" placeholder="please enter your password" class="input-box">
+</div>
+<div>
+    <label for="comment">enter your comment</label>
+    <textarea name="comment" id="comment" class="textarea-box"></textarea>
+</div>
+<div>
+    <label for="country">country</label>
+    <select name="country" id="country">
+        <option value="countries" disabled selected>countries</option>
+        <option value="Tabriz">Tabriz</option>
+        <option value="Tehran">Tehran</option>
+        <option value="Isfahan">Isfahan</option>
+        <option value="Mashhad">Mashhad</option>
+    </select>
+</div>
+<div>
+    <div>
+    <label for=""><input type="radio" value="mail" name="gender">mail</label>
+    </div>
+    <div>
+    <label for=""><input type="radio" value="femail" name="gender">femail</label>
+    </div>
+    <div>
+    <label for=""><input type="radio" value="other" name="gender">other</label>
+    </div>
+</div>
+<div>
+    <button type="submit" class="btn">Login</button>
+</div>
+<br>
+<div>
+    <button type="reset" class="btn">Remove</button>
+</div>
+</form>
+
+ </div>   
+</body>
+</html>

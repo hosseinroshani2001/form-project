@@ -1,0 +1,73 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+
+    background-color: rgba(0, 0, 255, 0.432);
+margin-top: 10px
+}
+
+input , textarea , select , button {
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#form-contaner {
+background: white;
+width: 500px;
+margin: 0 auto;
+border-radius: 16px;
+padding: 20px 30px;
+box-shadow: 0 12px 28px #000014;
+}
+
+
+
+#form-contaner .form-title {
+    text-align: center;
+    margin-bottom: 24px;
+}
+#form-contaner label {
+   display: block;
+width: 100%;
+padding: 6px;
+
+}
+
+#form-contaner  .input-box {
+    width: 100%;
+ padding: 10px;
+ border-radius: 8px;
+margin-bottom: 16px;
+border: 1px solid black;
+
+}
+
+#form-contaner .input-box::placeholder {
+    color: #a2a2a2;
+}
+#form-contaner .textarea-box {
+    width: 100%;
+    resize: none;
+    border-radius: 8px;
+
+}
+#form-contaner .btn {
+    color: white;
+    background-color: black;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 2px;
+}
+
+#form-contaner .btn:hover{
+    background-color: red;
+ 
+}
